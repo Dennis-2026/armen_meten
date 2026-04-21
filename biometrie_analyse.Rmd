@@ -1,0 +1,55 @@
+---
+title: "Biometrie analyse"
+author: "Oscar Dogger en Dennis Kuiper"
+date: "21-4-2026"
+output: html_document
+---
+
+## Libraries
+
+```{r include=FALSE}
+library(tidyr)
+library(ggplot2)
+library(dplyr)
+```
+
+## Data loading
+
+```{r}
+data <- read.csv("/homes/oadogger/Downloads/arm-hand-data.csv",
+                 header = TRUE,
+                 sep = ",")
+data <- data[, 1:6]
+names(data) <- c("subject_ID", "Gender", "Voorarm", "Voorarm_hand", "technician", "Hand")
+```
+
+## Transform and create
+
+```{r echo=FALSE}
+data$Gender <- factor(data$Gender, levels = c("M", "V"), labels = c("male", "female"))
+
+#head(data)
+data <- data %>%
+  arrange(subject_ID)
+
+```
+
+
+## Ratios
+
+```{r}
+data$ratio <- data$Voorarm / data$Hand
+```
+
+
+## Visualizations
+
+```{r}
+ggplot(data = data,
+       mapping = aes(x = Gender, y = ratio, fill = technician)) +
+  geom_boxplot()
+```
+
+
+
+

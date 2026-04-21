@@ -1,0 +1,23 @@
+---
+title: "Protocol"
+author: "Oscar Dogger"
+date: "21-4-2026"
+output: html_document
+---
+
+## Protocol voor het meten van hand- en onderarmlengte
+
+##### Benodigdheden
+
+1. Meetlint of maatlat
+2. Spreadsheet om resultaten vast te leggen (offline toegankelijk)
+
+##### Data verzamelen
+Zoek, samen met een ander groepje van je klas, in of rond het schoolgebouw medestudenten. Vraag beleefd of ze willen participeren in een klein wetenschappelijk onderzoekje voor school waarbij de lengte van hun voorarm en hand worden opgenomen.
+Is het antwoord nee, dan groet je vriendelijk en zoek je verder.
+Is het antwoord ja, dan vraag je of de proefpersoon de arm horizontaal en gestrekt wil houden met de palm naar omhoog. Vervolgens meet je zowel de lengte van hun voorarm en hand, in centimers. Deze leg je vast in de spreadsheet, samen met je naam en geef van de opmeter. Geef de proefpersoon een ID om hun te identificeren (géén naam!). Ten slotte vraag je aan de proefpersoon zijn/haar/hun biologisch gender. Wil de proefpersoon deze niet geven, of is die nonbinair, dan leg je dit vast als “anders/onbekend”. Het “parallel groepje” (dat niet jouw bevindingen mag horen) doet dezelfde meting en slaat deze met dezelfde participant identifier op.
+Bedank de proefpersoon voor deelname.
+Wissel de metingen af tussen de verschillende studenten in jouw groepje.
+
+Ga door totdat van voldoende proefpersonen de gegevens zijn verzameld. 
+:::
